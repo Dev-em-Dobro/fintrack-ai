@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 248 50% 98%;
+    --foreground: 160 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 10% 15%;
+
+  --primary: 28 85% 50%;
+    --primary-foreground: 0 0% 100%;
+    
+    --primary-light: 160 70% 45%;
+    --primary-dark: 160 90% 32%;
+
+    --secondary: 174 44% 51%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 14.3% 95.9%;
+    --muted-foreground: 220 8.9% 46.1%;
+
+    --accent: 174 60% 51%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 160 84% 39%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 160 84% 39%;
+
+    --radius: 0.75rem;
+
+  --gradient-primary: linear-gradient(135deg, hsl(28 85% 50%), hsl(14 80% 60%));
+  --gradient-card: linear-gradient(to bottom right, hsl(28 85% 50%), hsl(28 90% 40%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%), hsl(160 84% 39%));
+    
+    --shadow-soft: 0 2px 8px -2px hsl(160 84% 39% / 0.1);
+    --shadow-medium: 0 4px 16px -4px hsl(160 84% 39% / 0.15);
+    --shadow-strong: 0 8px 32px -8px hsl(160 84% 39% / 0.25);
+  }
+
+  .dark {
+    --background: 160 15% 8%;
+    --foreground: 160 5% 95%;
+
+    --card: 160 12% 12%;
+    --card-foreground: 160 5% 95%;
+
+    --popover: 160 12% 12%;
+    --popover-foreground: 160 5% 95%;
+
+    --primary: 160 70% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 174 35% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 160 10% 20%;
+    --muted-foreground: 160 5% 65%;
+
+    --accent: 174 50% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 160 70% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 10% 20%;
+    --input: 160 10% 20%;
+    --ring: 160 70% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
